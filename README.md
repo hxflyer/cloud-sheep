@@ -1,6 +1,6 @@
 # Cloud Sheep Classic
 
-[**Download the single-file game**][play] · Original idea by [Charlsy (@imcjarlsy)](https://x.com/imcjarlsy)
+[**Play in your browser**][play] · [Download the single-file game][download] · Original idea by [Charlsy (@imcjarlsy)](https://x.com/imcjarlsy)
 
 [![A rainbow sheep wearing a bubble helmet floats above Earth, with a pink ringed planet in the distance.](cover.jpg)][play]
 
@@ -18,4 +18,5 @@ Download `index.html` and open it in a browser with WebGL 2 enabled. The whole g
 
 [Technology and sound credits](NOTICE.md)
 
-[play]: ./index.html?raw=true
+[play]: https://hxflyer.github.io/cloud-sheep/
+[download]: ./index.html?raw=true
